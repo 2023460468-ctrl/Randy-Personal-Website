@@ -1,0 +1,114 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    text-align: center;
+    background-color: #98FB98;
+    background-image: url("nature.jpg");
+    background-size: cover;
+    background-position: top 25% right 0;
+    font-size: 20px;
+}
+   p {
+    text-align: justify; 
+    max-width: 800px;    
+    margin: 20px auto;   
+} 
+.my-box {
+    background-color: #ffffff;    
+    border: 2px solid #333333;    
+    padding: 20px;                
+    margin: 30px auto;            
+    width: 50%;                   
+    border-radius: 15px;          
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.1); 
+}
+nav {
+    background-color: #333;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#datetime {
+    background: #eee;
+    padding: 10px;
+    font-family: gagalin;
+}
+
+section {
+    padding: 50px;
+    min-height: 400px;
+}
+
+.home-pic {
+    width: 300px;
+    height: 350px;
+    border: 5px solid white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.achievement-list {
+    list-style: none;
+    font-size: 1.7rem;
+}
+display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+.achievement-card {
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    height: 200px;
+    width: 100px;
+    padding: 10px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.carousel-container {
+    position: relative;
+    max-width: 500px;
+    margin: auto;
+    overflow: hidden;
+}
+
+.carousel-slide {
+    display: none;
+}
+
+.carousel-slide img {
+    width: 80%;
+}
+
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.next { right: 0; }
+.prev { left: 0; }
+
+.declaration {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    background: black;
+    color: white;
+    padding: 5px 10px;
+    font-size: 20px;
+    opacity: 0.7;
+}

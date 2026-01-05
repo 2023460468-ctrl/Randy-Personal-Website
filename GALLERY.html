@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="education.html">Education</a>
+        <a href="achievement.html">Achievement</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <div id="datetime"></div>
+
+    <section>
+        <h1>My Gallery</h1>
+        <div class="carousel-container">
+            <div class="carousel-slide">
+                <img src="Randy2.jpg" alt="Image 1">
+            </div>
+            <div class="carousel-slide">
+                <img src="Randy3.jpg" alt="Image 2">
+            </div>
+	    <div class="carousel-slide">
+                <img src="Randy4.jpg" alt="Image 2">
+            </div>
+            <div class="carousel-slide">
+                <img src="Randy5.jpg" alt="Image 2">
+            </div>
+            <div class="carousel-slide">
+                <img src="Randy6.jpg" alt="Image 2">
+            </div>
+             <div class="carousel-slide">
+                <img src="Randy7.jpg" alt="Image 2">
+            </div>
+
+            <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+            <button class="next" onclick="changeSlide(1)">&#10095;</button>
+        </div>
+        <audio controls loop><source src="music.mp3" type="audio/mpeg"></audio>
+    </section>
+
+    <div class="declaration">This websites is created to fulfilled the requirement for IMD318 Individual Assignment. </div>
+    <script src="script.js"></script>
+</body>
+</html>
